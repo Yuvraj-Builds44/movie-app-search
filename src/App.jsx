@@ -9,7 +9,7 @@ function App() {
 
   async function searchMovie(e){
     e.preventDefault();
-    let apikey = "10ba585f¸";
+    let apikey = "10ba585f";
     let url = `https://www.omdbapi.com/?apikey=${apikey}&s=${encodeURIComponent(search)}`;
     try{
       setLoading(true);
